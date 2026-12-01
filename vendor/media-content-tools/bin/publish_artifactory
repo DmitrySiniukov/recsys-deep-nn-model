@@ -1,0 +1,34 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+function main(){
+  local VERSION="$(grep 'version=' setup.py | grep -o "'.*'" | sed "s/'//g")"
+  local URL="https://artifacts.schibsted.io/artifactory/pypi-local/curate/media-content-tools/$VERSION/media-content-tools-$VERSION-py3-none-any.whl"
+
+  if [ ! -f ~/.pypirc ]
+  then
+  cat >~/.pypirc <<EOF
+[distutils]
+index-servers = artifactory
+[artifactory]
+repository: https://artifacts.schibsted.io/artifactory/api/pypi/pypi-local
+username: $ARTIFACTORY_USER
+password: $ARTIFACTORY_PWD
+EOF
+  fi
+
+  if curl -u "$ARTIFACTORY_USER":"$ARTIFACTORY_PWD" --output /dev/null --silent --head --fail "$URL"; then
+    echo "Wheel will not be published to artifactory as media-content-tools v$VERSION already exists."
+  else
+    echo "Publishing media-content-tools v$VERSION to artifactory."
+    python setup.py bdist_wheel upload -r artifactory
+    local TAG="v$VERSION"
+    git config user.email "builds@travis-ci.com"
+    git config user.name "Travis CI"
+    git tag -a "$TAG" -m "media-content-tools upgraded to $TAG"
+    git push git@github.schibsted.io:spt-mediaplatform/media-content-tools.git --tags
+  fi
+}
+
+main

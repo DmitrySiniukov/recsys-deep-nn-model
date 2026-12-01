@@ -1,0 +1,30 @@
+#!/usr/bin/env python
+
+from argparse import ArgumentParser
+from media_content_tools import CAPIClient
+
+
+def read_ids_from_file(file):
+    with open(file) as f:
+        return [line.strip() for line in f.readlines()]
+
+
+def main():
+    arg_parser = ArgumentParser(description='Tool to retrieve articles from CAPI by a list of ids')
+    input_group = arg_parser.add_mutually_exclusive_group(required=True)
+    input_group.add_argument('-i', '--id', nargs='+', help='List of article IDs')
+    input_group.add_argument('-f', '--file', help='File with a newline-separated list of article IDs')
+    arg_parser.add_argument('-k', '--key', type=str, required=True, help='secret key to CAPI')
+    arg_parser.add_argument('-u',
+                            '--url',
+                            type=str,
+                            default='http://api.schibsted.tech/',
+                            help='CAPI url - defaults to https://api.schibsted.tech/')
+    args = arg_parser.parse_args()
+    client = CAPIClient.CAPIClient(args.url, args.key)
+    ids = read_ids_from_file(args.file) if args.file else args.id
+    print(client.get_by_ids(ids))
+
+
+if __name__ == '__main__':
+    main()

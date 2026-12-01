@@ -1,0 +1,9 @@
+boto3==1.7.48
+cachetools==3.0.0
+elasticsearch==6.3.0
+filelock==3.0.4
+gevent==1.2.2
+requests==2.19.1
+requests_aws4auth==0.9
+responses==0.8.1
+typing==3.6.4

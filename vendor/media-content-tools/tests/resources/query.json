@@ -1,0 +1,25 @@
+{
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "range": {
+            "created": {
+              "gte": 1514764800,
+              "lte": 1527811200
+            }
+          }
+        }
+      ],
+      "must_not": [
+        {
+          "terms": {
+            "status": [
+              "active"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "authors": [
+    {
+      "title": "Kjetil Hanssen",
+      "contacts": [
+        {
+          "type": "email",
+          "value": "kjetil.hanssen@aftenposten.no"
+        }
+      ],
+      "description": "",
+      "image": "943b46ca-6453-47fc-a0d8-9a7807d78642",
+      "imageAsset": {
+        "id": "943b46ca-6453-47fc-a0d8-9a7807d78642"
+      },
+      "id": "f219b6c1-77e7-449d-b1f5-56c1ac31773d"
+    }
+  ],
+  "characteristics": {
+    "lifetime": 20,
+    "hotness": 60
+  },
+  "changes": {
+    "created": "2018-04-16T06:16:27Z",
+    "updated": "2018-04-17T08:05:59Z",
+    "firstPublished": "2018-04-17T07:06:55Z",
+    "published": "2018-04-17T07:06:55Z"
+  },
+  "components": [
+    {
+      "type": "image",
+      "caption": {
+        "value": "En kvinne holder en plakat under en demonstrasjon i Hyderabad etter voldtekten og drapet på Asifa (8). "
+      },
+      "byline": {
+        "title": "Mahesh Kumar A. / AP/NTB scanpix"
+      },
+      "imageAsset": {
+        "id": "7d4a9a1d-47b4-4d67-b2ad-46ad1d6276fe",
+        "size": {
+          "width": 5662,
+          "height": 3840
+        }
+      },
+      "characteristics": {}
+    },
+    {
+      "text": {
+        "value": "Voldtekten og drapet av åtte år gamle Asifa har rystet India. Saken har satt fyr på både religiøse og politiske motsetninger."
+      },
+      "type": "text",
+      "subtype": "lead"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Innholdet i politirapporten fra Kathua i delstaten Jammu og Kashmir om hendelsen er rystende lesning: 10. januar i år leter den åtte år gamle muslimske jenta etter familiens hester som gresser et sted i området. To unge gutter kidnapper henne, voldtar henne i en skog og tar henne med til et hindutempel."
+      }
+    },
+    {
+      "text": {
+        "value": "Vervet av onkelen"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Ifølge politiet er den ene unge gutten, en mindreårig, vervet til oppdraget av sin onkel, en pensjonert offentlig tjenestemann og lokal hindu-størrelse. Han er på kant med det muslimske nomadesamfunnet som jenta tilhører. Motivet for ugjerningen skal være å skremme dem vekk."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "I tempelet blir jenta dopet og holdt fanget i tre dager. Den eldre mannens sønn og andre menn, blant dem politifolk, blir tilkalt slik at også de kan komme for å voldta åtteåringen, ifølge politiet. "
+      }
+    },
+    {
+      "type": "image",
+      "caption": {
+        "value": "En jente holder opp en plakat med teksten «Er jeg den neste?» under en demonstrasjon mot voldtekten og drapet på en åtte år gammel jente i India."
+      },
+      "byline": {
+        "title": "Sivaram V / Reuters/NTB scanpix"
+      },
+      "imageAsset": {
+        "id": "72162486-bcaf-44f6-b269-3e7e073e84c6",
+        "size": {
+          "width": 5203,
+          "height": 3620
+        }
+      },
+      "characteristics": {}
+    },
+    {
+      "text": {
+        "value": "Kvalt med eget skjerf"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "13. januar – tre dager etter kidnappingen – skal jenta ha blitt voldtatt to ganger. Lederen bestemmer at det er på tide å drepe henne, men to av de involverte vil voldta henne først. Den ene av de opprinnelige kidnapperne, en mindreårig gutt, kveler henne på ettermiddagen med hennes eget skjerf, mener politiet. Han slår henne deretter i hodet med en stein for å være sikker på at hun er død. 15. januar dumpes hun i jungelen. 17. januar blir hun funnet."
+      }
+    },
+    {
+      "type": "image",
+      "caption": {
+        "value": "I dette provisoriske huset i Kathua i Indias Jammu og Kashmir-provins bodde den åtte år gamle jenta deler av året."
+      },
+      "byline": {
+        "title": "Channi Anand / AP / NTB scanpix"
+      },
+      "imageAsset": {
+        "id": "a9ddf4e1-05e5-4892-b70b-7014704df313",
+        "size": {
+          "width": 5760,
+          "height": 3840
+        }
+      },
+      "characteristics": {}
+    },
+    {
+      "text": {
+        "value": "Dominert indiske medier"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Den indiske avisen Firstpost har publisert politirapporten. Den siste uken, etter hvert som detaljene i saken er blitt kjent, har den blusset opp og dominert indiske medier. Seks personer er anklaget for ugjerningene mot Asifa og to politifolk for motarbeiding av rettsvesenet. Den mindreårige har overfor politiet vedgått kidnappingen, men ikke de andre forbrytelsene. Alle åtte erklærte seg mandag ikke skyldige.",
+        "markup": [
+          {
+            "type": "link:external",
+            "offset": 19,
+            "length": 9,
+            "uri": "https://www.firstpost.com/india/kathua-rape-and-murder-case-full-text-of-chargesheet-filed-by-jammu-and-kashmir-police-4426853.html"
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "value": "Protester mot politiet"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Rettsprosessen startet mandag selv om en lokal advokatforening forrige uke forsøkte å hindre politiet i å overlevere etterforskningsmaterialet til en dommer. De mente at det lokale politiet var inhabile i saken, og at den måtte overføres til føderale myndigheter. To lokale topper i regjeringspartiet BJP deltok i protestene mot politiet."
+      }
+    },
+    {
+      "type": "image",
+      "caption": {
+        "value": "Saken om åtte år gamle Asifa har utløst demonstrasjoner og minnemarkeringer flere steder i India. "
+      },
+      "byline": {
+        "title": "Rafiq Maqbool / AP/NTB scanpix"
+      },
+      "imageAsset": {
+        "id": "053eea84-4574-40af-bf09-a95272523ad2",
+        "size": {
+          "width": 4334,
+          "height": 2701
+        }
+      },
+      "characteristics": {}
+    },
+    {
+      "text": {
+        "value": "Kritiserer regjeringsparti"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Human Rights Watch sier i en uttalelse at de flere ganger har avdekket at lokale myndigheter ofte forsøker å beskytte mektige overgripere. ",
+        "markup": [
+          {
+            "type": "link:external",
+            "offset": 31,
+            "length": 9,
+            "uri": "https://www.hrw.org/news/2018/04/10/prejudice-flares-after-rape-murder-muslim-child-india"
+          }
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Likevel er det rystende at advokater i Kathua så åpenlyst forsøkte å motarbeide rettsvesenet i denne saken, mener HRW."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Organisasjonen kritiserer regjeringspartiet BJP for ikke å være tydelig nok i saken."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Mange BJP-tilhengere ser på grunn av religiøse fordommer ut til å være villige til å droppe sin strenge holdning mot seksuell vold, mener HRW."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Påtalemyndigheten i Jammu og Kashmir har ifølge Times of India utnevnt to sikher som aktorer i saken for å unngå påstander om religiøs partiskhet. Jentas slektninger har krevd at gjerningsmennene må dømmes til døden.",
+        "markup": [
+          {
+            "type": "link:external",
+            "offset": 48,
+            "length": 14,
+            "uri": "https://timesofindia.indiatimes.com/india/trial-in-kathua-rape-murder-case-begins-monday/articleshow/63774421.cms"
+          }
+        ]
+      }
+    },
+    {
+      "text": {
+        "value": "Statsminister: Vi skammer oss alle"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Indias statsminister Narendra Modi er blitt kritisert for ikke å ha tatt ordet om udåden, men under markeringen av en høytid denne helgen snakket han om saken."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Som land og som samfunn skammer vi oss alle. Jeg vil forsikre landet om at ingen gjerningsmann vil bli skånet. Fullstendig rettferd skal skje for våre døtre. Vi må alle stå sammen i kampen mot slik ondskap i samfunnet, sa Modi."
+      }
+    },
+    {
+      "text": {
+        "value": "Vil ha dødsstraff"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Andre i regjeringspartiet går lengre og vil ha obligatorisk dødsstraff for dem som har begått voldtekt av mindreårige. "
+      }
+    },
+    {
+      "type": "url",
+      "url": "https://twitter.com/dreamgirlhema/status/985052808700354560",
+      "data": {
+        "type": "tweet",
+        "canonicalUrl": "https://twitter.com/dreamgirlhema/status/985052808700354560",
+        "customProperties": {
+          "schema": "tweet",
+          "created": "Sat Apr 14 07:11:05 +0000 2018",
+          "text": "There shd be a national uprising with strong support from the media, against these animals who don’t  spare even ba… https://t.co/VoYKiHTFff",
+          "user": {
+            "title": "dreamgirlhema",
+            "avatarUrl": "https://pbs.twimg.com/profile_images/783521321653248002/wJ4T-dnE_normal.jpg"
+          },
+          "tweetId": "985052808700354560"
+        }
+      },
+      "title": {
+        "value": "There shd be a national uprising with strong support from the media, against these animals who don’t spare even ba… https://t.co/VoYKiHTFff"
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Den tidligere Bollywood-stjernen Hema Malini, parlamentsmedlem for BJP, er blant disse."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Det bør ikke være noen kausjon eller benådning for voldtektsmenn, heller ikke når de er mindreårige, mener hun."
+      }
+    },
+    {
+      "text": {
+        "value": "Gulati: Religiøse undertoner"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Stortingsrepresentant Himanshu Gulati (Frp) fra Akershus følger indisk samfunnsdebatt tett og besøker landet fem-seks ganger i året. Tirsdag skal han møte statsminister Modi i Stockholm. De siste årene har flere andre voldtektssaker opprørt landet.",
+        "markup": [
+          {
+            "type": "link:external",
+            "offset": 187,
+            "length": 60,
+            "uri": "https://www.aftenposten.no/meninger/kommentar/i/pVEX/India_-en-nasjon-av-voldtektsmenn"
+          }
+        ]
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Denne saken har i tillegg fått religiøse undertoner, sier han."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Han minner om at India er svært sammensatt med sine 1,3 milliarder innbyggere og store minoritsgrupper."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Selv om disse har fått sterke rettigheter og gjør seg gjeldende i det politiske liv, er det også store spenninger, sier Gulati."
+      }
+    },
+    {
+      "text": {
+        "value": "– Bremse farlige holdninger"
+      },
+      "type": "text",
+      "subtype": "heading"
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "Han tror at statsminister Modi tirsdag vil legge vekt på å snakke om vekst og handel med de skandinaviske land."
+      }
+    },
+    {
+      "type": "text",
+      "text": {
+        "value": "– Til syvende og sist er det dette som kan bremse farlige, konservative holdninger. Til tross for sterk økning i velstanden er det mye fattigdom og manglende utdanning. Det gjør at det er stor forskjell på holdninger i bygd og by, sier Gulati."
+      }
+    },
+    {
+      "items": [
+        {
+          "value": "Aftenpostens kommentator skrev i 2015: India, en nasjon av voldtektsmenn?",
+          "markup": [
+            {
+              "type": "style:strong",
+              "offset": 0,
+              "length": 73
+            },
+            {
+              "type": "link:external",
+              "offset": 39,
+              "length": 34,
+              "uri": "https://www.aftenposten.no/meninger/kommentar/i/pVEX/India_-en-nasjon-av-voldtektsmenn"
+            }
+          ]
+        },
+        {
+          "value": "Hva er det med indiske menn? «Vi, to indiske gutter på 26 og 27 år, er fascinert av tanken på å skulle gå i oss selv og fortelle historien om den indiske gjennomsnittsmannen.»",
+          "markup": [
+            {
+              "type": "style:strong",
+              "offset": 0,
+              "length": 175
+            },
+            {
+              "type": "link:external",
+              "offset": 29,
+              "length": 146,
+              "uri": "https://www.aftenposten.no/meninger/i/j0Re/Hva-er-det-med-indiske-menn"
+            }
+          ]
+        }
+      ],
+      "type": "list",
+      "subtype": "unordered"
+    },
+    {
+      "url": "https://api.schibsted.tech/proxy/content/v3/publication/ap/multimedias/270f1ea0d23a3a4c06d5929581176f37/Uriksspelt",
+      "type": "deprecated-integration"
+    }
+  ],
+  "customProperties": {
+    "presentation": "news",
+    "paywall": "closed",
+    "ap_comments": "automatic",
+    "comments": "automatic",
+    "ap_frontPageTitle": "Jenta (8) ble kidnappet, dopet ned, voldtatt i tre dager og kvalt. Saken har satt landet i kok.",
+    "ap_frontPageLeadText": "",
+    "frontPageLeadText": "",
+    "ap_paywall": "closed",
+    "origin": "ap",
+    "frontPageTitle": "Jenta (8) ble kidnappet, dopet ned, voldtatt i tre dager og kvalt. Saken har satt landet i kok.",
+    "ap_frontPageImage": {
+      "size": {
+        "width": 5662,
+        "height": 3840
+      },
+      "id": "165c11cb-db62-4c95-b62d-845833dbd977"
+    },
+    "ap_presentation": "news"
+  },
+  "id": "kaGXg6",
+  "newsroom": "ap",
+  "schemaType": "article",
+  "schemaVersion": 4,
+  "section": {
+    "id": "7525c2b5-4d9d-43e3-a086-b0fabb5f3ad6",
+    "title": "Verden",
+    "enabled": true
+  },
+  "tags": [
+    {
+      "id": "01dce916-e23e-4e83-b3ba-b34d4879bfd5",
+      "type": "location",
+      "title": "India",
+      "enabled": true
+    },
+    {
+      "id": "3486904c-99ed-4994-9410-65611bea4918",
+      "type": "descriptor",
+      "title": "Voldtekt",
+      "enabled": true
+    }
+  ],
+  "title": {
+    "value": "Jenta (8) ble kidnappet, dopet ned, voldtatt i tre dager og kvalt. Saken har satt landet i kok."
+  },
+  "version": {
+    "sequenceNo": 44
+  },
+  "promotionContent": {
+    "title": {
+      "value": "Jenta (8) ble kidnappet, dopet ned, voldtatt i tre dager og kvalt. Saken har satt landet i kok."
+    },
+    "imageAsset": {
+      "id": "25f60591-e96f-4097-afee-8f71534ebc72",
+      "size": {
+        "width": 5662,
+        "height": 3840
+      }
+    }
+  },
+  "state": "published"
+}

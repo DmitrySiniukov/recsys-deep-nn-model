@@ -1,0 +1,374 @@
+{
+    "_links": {
+        "self": {
+            "href": "https://svp.vg.no/svp/api/v1/"
+        }
+    },
+    "_embedded": {
+        "providers": [
+            {
+                "id": "ab",
+                "label": "Aftonbladet",
+                "linkedProviders": [
+                    "svd",
+                    "vgtv",
+                    "ridenews"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/ab"
+                    }
+                }
+            },
+            {
+                "id": "vgtv",
+                "label": "VGTV",
+                "linkedProviders": [
+                    "ab",
+                    "ap",
+                    "bt",
+                    "sa",
+                    "fvn"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/vgtv"
+                    }
+                }
+            },
+            {
+                "id": "sa",
+                "label": "Stavanger Aftenblad",
+                "linkedProviders": [
+                    "ap",
+                    "bt",
+                    "fvn",
+                    "vgtv",
+                    "100sport",
+                    "riks",
+                    "adressa",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/sa"
+                    }
+                }
+            },
+            {
+                "id": "fvn",
+                "label": "Fædrelandsvennen",
+                "linkedProviders": [
+                    "ap",
+                    "bt",
+                    "sa",
+                    "vgtv",
+                    "100sport",
+                    "riks",
+                    "adressa",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/fvn"
+                    }
+                }
+            },
+            {
+                "id": "bt",
+                "label": "Bergens Tidende",
+                "linkedProviders": [
+                    "ap",
+                    "sa",
+                    "fvn",
+                    "vgtv",
+                    "100sport",
+                    "riks",
+                    "adressa",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/bt"
+                    }
+                }
+            },
+            {
+                "id": "ap",
+                "label": "Aftenposten",
+                "linkedProviders": [
+                    "bt",
+                    "sa",
+                    "fvn",
+                    "vgtv",
+                    "100sport",
+                    "riks",
+                    "adressa",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/ap"
+                    }
+                }
+            },
+            {
+                "id": "svd",
+                "label": "Svenska Dagbladet",
+                "linkedProviders": [],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/svd"
+                    }
+                }
+            },
+            {
+                "id": "adressa",
+                "label": "Adresseavisa",
+                "linkedProviders": [
+                    "altaposten",
+                    "folkebladet",
+                    "harstad",
+                    "itromso",
+                    "rbnett",
+                    "smp",
+                    "tronderavisa",
+                    "100sport",
+                    "riks",
+                    "ap",
+                    "bt",
+                    "sa",
+                    "fvn",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/adressa"
+                    }
+                }
+            },
+            {
+                "id": "vgtvs",
+                "label": "VGTV Sponset",
+                "linkedProviders": [],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/vgtvs"
+                    }
+                }
+            },
+            {
+                "id": "altaposten",
+                "label": "Altaposten",
+                "linkedProviders": [
+                    "adressa",
+                    "folkebladet",
+                    "harstad",
+                    "itromso",
+                    "rbnett",
+                    "smp",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/altaposten"
+                    }
+                }
+            },
+            {
+                "id": "folkebladet",
+                "label": "Folkebladet",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "harstad",
+                    "itromso",
+                    "rbnett",
+                    "smp",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/folkebladet"
+                    }
+                }
+            },
+            {
+                "id": "harstad",
+                "label": "Harstad",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "folkebladet",
+                    "itromso",
+                    "rbnett",
+                    "smp",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/harstad"
+                    }
+                }
+            },
+            {
+                "id": "itromso",
+                "label": "Itromso",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "folkebladet",
+                    "harstad",
+                    "rbnett",
+                    "smp",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/itromso"
+                    }
+                }
+            },
+            {
+                "id": "rbnett",
+                "label": "Rbnett",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "folkebladet",
+                    "harstad",
+                    "itromso",
+                    "smp",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/rbnett"
+                    }
+                }
+            },
+            {
+                "id": "smp",
+                "label": "Sunnmørsposten",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "folkebladet",
+                    "harstad",
+                    "itromso",
+                    "rbnett",
+                    "tronderavisa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/smp"
+                    }
+                }
+            },
+            {
+                "id": "tronderavisa",
+                "label": "Aftonbladet",
+                "linkedProviders": [
+                    "adressa",
+                    "altaposten",
+                    "folkebladet",
+                    "harstad",
+                    "itromso",
+                    "rbnett",
+                    "smp"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/tronderavisa"
+                    }
+                }
+            },
+            {
+                "id": "podcast",
+                "label": "Podcast",
+                "linkedProviders": [],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/podcast"
+                    }
+                }
+            },
+            {
+                "id": "100sport",
+                "label": "100% sport",
+                "linkedProviders": [
+                    "vgtv",
+                    "ap",
+                    "bt",
+                    "sa",
+                    "adressa",
+                    "fvn",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/100sport"
+                    }
+                }
+            },
+            {
+                "id": "riks",
+                "label": "Riks",
+                "linkedProviders": [
+                    "adressa",
+                    "ap",
+                    "bt",
+                    "sa",
+                    "fvn",
+                    "brandstudio"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/riks"
+                    }
+                }
+            },
+            {
+                "id": "schibsted",
+                "label": "Schibsted",
+                "linkedProviders": [],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/schibsted"
+                    }
+                }
+            },
+            {
+                "id": "ridenews",
+                "label": "Ridenews",
+                "linkedProviders": [
+                    "ab"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/ridenews"
+                    }
+                }
+            },
+            {
+                "id": "brandstudio",
+                "label": "Brandstudio",
+                "linkedProviders": [
+                    "ap",
+                    "bt",
+                    "sa",
+                    "fvn",
+                    "100sport",
+                    "riks",
+                    "adressa"
+                ],
+                "_links": {
+                    "self": {
+                        "href": "https://svp.vg.no/svp/api/v1/brandstudio"
+                    }
+                }
+            }
+        ]
+    },
+    "total_items": 22
+}

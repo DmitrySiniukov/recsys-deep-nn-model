@@ -1,0 +1,11 @@
+.capi_cache/
+
+# Created by .ignore support plugin (hsz.mobi)
+.idea/
+/.coverage
+/media_content_tools.egg-info/
+build/
+dist/
+*.pyc
+.DS_Store
+.svp_cache/

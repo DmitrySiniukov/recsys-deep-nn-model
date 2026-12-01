@@ -1,0 +1,54 @@
+#!/usr/bin/env python
+from typing import Iterable, TextIO
+
+import sys
+
+from media_content_tools import parser
+import os
+import itertools
+from argparse import ArgumentParser
+
+
+def iter_files(input_path: str) -> Iterable[str]:
+    if os.path.isfile(input_path):
+        return [input_path]
+    elif os.path.isdir(input_path):
+        return itertools.chain.from_iterable(
+            iter_files(os.path.join(str(os.path.abspath(input_path)), f)) for f in os.listdir(input_path)
+        )
+    else:
+        raise ValueError('Invalid file object: {}'.format(input_path))
+
+
+def get_output_writer(directory: str, filename: str) -> (bool, TextIO):
+    if not directory:
+        return True, sys.stdout
+    elif os.path.isfile(directory):
+        return True, open(directory, 'a')
+    elif os.path.isdir(directory):
+        return False, open(os.path.join(directory, filename), 'w')
+    elif directory.endswith('.json'):
+        True, open(directory, 'a')
+    else:
+        os.mkdir(directory)
+        return False, open(os.path.join(directory, filename), 'w')
+
+
+def main():
+    arg_parser = ArgumentParser(description='Tool for easy extraction of Schibsted media text content')
+    arg_parser.add_argument('input', type=str, help='path to input file or directory')
+    arg_parser.add_argument('-o', '--output', type=str, required=False,
+                            help='path to output file or directory (optional, defaults to STDOUT)')
+    args = arg_parser.parse_args()
+
+    print('Reading from {}'.format(args.input))
+    for path in iter_files(args.input):
+        with open(path) as f:
+            is_append, out = get_output_writer(args.output, os.path.basename(path))
+            out.write(str(parser.load(f)))
+            if is_append:
+                out.write('\n')
+
+
+if __name__ == '__main__':
+    main()

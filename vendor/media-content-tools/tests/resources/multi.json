@@ -1,0 +1,19 @@
+{
+  "hits": {
+    "total": 2,
+    "from": 0,
+    "size": 2
+  },
+  "items": [
+    {
+      "newsroom": "ap",
+      "locale": "no",
+      "id": "e1BREl"
+    },
+    {
+      "newsroom": "ap",
+      "locale": "no",
+      "id": "kaGXg6"
+    }
+  ]
+}

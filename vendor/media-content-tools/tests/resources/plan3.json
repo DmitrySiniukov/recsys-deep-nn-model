@@ -1,0 +1,288 @@
+{
+  "id": "e1BREl",
+  "title": "Oslo-pendling med elbil kan koste 71 kroner innen 2025",
+  "updated": "2018-04-18T07:02:59.290Z",
+  "newsLifetime": 1,
+  "newsValue": 5,
+  "section": {
+    "id": "abcd-1234"
+  },
+  "resources": [
+    {
+      "id": "8cdece62-e143-4af2-a0fb-42154d14c900",
+      "type": "photo",
+      "sourceId": "https://api.scanpix.no/v2/download/quiet/editorial/tc4288cd/high",
+      "processedId": "9ce0a11f-569f-4d85-a2c0-6d544cc790c9",
+      "metadata": {
+        "figure": false,
+        "sensitive": false
+      },
+      "transformations": [],
+      "processedSize": {
+        "w": 5315,
+        "h": 3543
+      },
+      "text": "Å pendle til Oslo med elbil kan bli dyrere. I dag er det gratis for elbiler å passere bomringen rundt Oslo. ",
+      "originalSize": {
+        "w": 5315,
+        "h": 3543
+      },
+      "fromId": "3d874fc999bfc022293e5bf890d9b1a1db09d366",
+      "byline": "Junge, Heiko / NTB scanpix"
+    },
+    {
+      "id": "7947bd02-c310-4072-90b3-745e9d8068ef",
+      "type": "text",
+      "paragraphs": [
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "I Oslo opphører bompengefritaket for elbiler neste år. Ifølge NRK kan det innen 2025 koste 71 kroner å reise mellom Bærum og Oslo.",
+            "markup": []
+          }
+        }
+      ],
+      "subtype": "lead"
+    },
+    {
+      "id": "f3c494b0-b7fa-444f-90ca-1d6b36e8158b",
+      "type": "text",
+      "paragraphs": [
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "NRK skriver at den aktuelle reisen vil koste 30 kroner per dag til neste år, 45 kroner i 2020, før reisen om sju år vil koste 71 kroner.",
+            "markup": [
+              {
+                "type": "link:external",
+                "offset": 0,
+                "length": 4,
+                "uri": "https://www.nrk.no/ostlandssendingen/70-kroner-i-bompenger-for-elbiler-1.14001977"
+              }
+            ]
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Den siste økningen i kostnader kommer som følge av regjeringens planer om å bygge ut E18 gjennom Asker og Bærum.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "– Jeg tror det kommer til å gjøre at veldig mange velger andre transportmidler. Det er kanskje også en del av målet, men gjør at vi må stille spørsmål ved om denne finansieringsløsningen er bærekraftig, sier generalsekretær Christina Bu i Elbilforeningen til NRK.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Fylkesordfører i Akershus, Anette Solli (H), mener at innføring av elbilbomavgifter er nødvendig.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "– Før eller siden er alle enige om at elbilfordelene må nedskaleres etter hvert som det kommer veldig mange elbiler, sier Solli til NRK.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Opphøringen av elbilfritaket kommer samtidig som antallet bomstasjoner øker fra 29 til 83. Det blir også satt opp bommer på bygrensa fra Romerike og Follo, slik det lenge har vært i retning Bærum.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Ifølge NRK blir bommene satt opp grunnet et ønske om å spre bompengebelastningen på et større antall bilister enn tidligere.",
+            "markup": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "e6de7f62-dabf-4f3c-abd0-4ba871e53a66",
+      "type": "text",
+      "paragraphs": [
+        {
+          "blockType": "list:unordered",
+          "items": [
+            {
+              "value": "MÅ ØKE BOMPENGENE OVER HELE LANDET: Norske byers planer for å øke sykling, gåing og kollektivtrafikk er vurdert. Konklusjon: De holder ikke mål.",
+              "markup": [
+                {
+                  "type": "style:strong",
+                  "offset": 0,
+                  "length": 144
+                },
+                {
+                  "type": "link:external",
+                  "offset": 112,
+                  "length": 32,
+                  "uri": "https://www.aftenposten.no/norge/i/ar6vL/Bare-knallharde-bomavgifter-far-folk-til-a-parkere-bilen-Men-farre-parkeringsplasser-i-byen-og-flere-boliger-pa-knutepunkt-ma-ogsa-til"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ddc07f9-ab07-4644-a3c9-9e66d675fcb3",
+      "type": "text",
+      "paragraphs": [
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Tiltaket Bu omtaler, er en del av Oslopakke 3-forliket, en overordnet plan for finansiering av store prosjekter som Bjørvikaprosjektet på E18.",
+            "markup": [
+              {
+                "type": "link:external",
+                "offset": 34,
+                "length": 20,
+                "uri": "https://www.vegvesen.no/vegprosjekter/oslopakke3"
+              }
+            ]
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "Myndighetene har hatt et ønske om å spre bompengebelastningen på en større andel av dem som reiser mellom Oslo og nabokommunene. Fylkesordføreren i Akershus, Anette Solli (H), mener at innføring av bomavgifter for elbiler er nødvendig.",
+            "markup": []
+          }
+        },
+        {
+          "blockType": "paragraph",
+          "text": {
+            "value": "– Før eller siden er alle enige om at elbilfordelene må nedskaleres etter hvert som det kommer veldig mange elbiler, sier Solli til NRK. ",
+            "markup": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "e9466b31-5ab9-4b2e-aa44-47a158f03376",
+      "type": "deprecated-integration",
+      "url": "https://api.schibsted.tech/proxy/content/v3/publication/ap/multimedias/3c028eb059d5bbb0eb5b2940ae771d13/Innenriks%2C%20SPELT%2C%20mars%20(1)"
+    }
+  ],
+  "authors": [
+    {
+      "id": "2e47d77a-ec01-4fd9-abf2-3684772526ff"
+    }
+  ],
+  "tags": [
+    {
+      "id": "abcd-1234"
+    }
+  ],
+  "published": "2018-04-17T07:38:57.717Z",
+  "firstPublished": "2018-04-17T07:38:57.717Z",
+  "created": "2018-04-17T07:30:51.196Z",
+  "story": {
+    "id": "111c4ad7-50e5-4dbb-a157-af24e06f850a"
+  },
+  "newsroom": "ap",
+  "properties": {
+    "ap_paywall": "automatic",
+    "ap_presentation": "news",
+    "ap_comments": "automatic",
+    "ap_frontPageLeadText": "",
+    "ap_frontPageTitle": "Slutt på gratis bompassering neste år - og så blir det enda dyrere",
+    "ap_frontPageImage": {
+      "fromId": "671ddb321f5a350b599e5892a0506a8cbec608b3",
+      "sourceId": "ap/ta9911aa_doc6wft0sip9lj90q6ddvi_doc6wft1e61dpxpvz4wdvh.jpg",
+      "originalSize": {
+        "w": 2836,
+        "h": 1595
+      },
+      "type": "photo",
+      "processedSize": {
+        "w": 2836,
+        "h": 1595
+      },
+      "processedId": "e97e5fda-66b8-424e-b0e2-7bde398cae18",
+      "transformations": [
+        {
+          "x": 0,
+          "y": 0,
+          "width": 2836,
+          "height": 1595,
+          "hotarea": {
+            "x": 908,
+            "y": 181,
+            "width": 1887,
+            "height": 1414
+          },
+          "type": "crop"
+        }
+      ]
+    }
+  },
+  "version": {
+    "sequenceNo": 12,
+    "time": "2018-04-18T07:02:59.295Z",
+    "auditEvent": {
+      "type": "UPDATED",
+      "user": {
+        "type": "user",
+        "id": "042ad172-4b5c-413a-918e-656409f8e4ef"
+      },
+      "changeLog": [
+        {
+          "property": "properties"
+        }
+      ]
+    }
+  },
+  "approvals": {
+    "finished": false,
+    "qualityAssured": false
+  },
+  "ownerId": "e485b3a8-8779-42b8-91c1-d4fe3ae43325",
+  "promotionContent": {
+    "title": "Oslo-pendling med elbil kan koste 71 kroner innen 2025",
+    "image": {
+      "fromId": "4471bc9e4f734bb03c26d62e179054af14da8392",
+      "sourceId": "https://api.scanpix.no/v2/download/quiet/editorial/tc42f274/high",
+      "originalSize": {
+        "w": 5472,
+        "h": 3648
+      },
+      "type": "photo",
+      "processedSize": {
+        "w": 5472,
+        "h": 3648
+      },
+      "processedId": "795f064e-8815-43e4-8539-4ac145786ee3"
+    }
+  },
+  "articleSource": {
+    "id": "ntb",
+    "title": "NTB",
+    "reference": "NTB5b629885-5d56-4ac4-b9a4-1d4a618ca964",
+    "authors": [
+      "karl.martin.jakobsen@ntb.no"
+    ],
+    "autoPublished": [],
+    "type": "licensed"
+  },
+  "originalSource": {
+    "id": "ntb",
+    "title": "NTB",
+    "reference": "NTB5b629885-5d56-4ac4-b9a4-1d4a618ca964",
+    "authors": [
+      "karl.martin.jakobsen@ntb.no"
+    ],
+    "autoPublished": [],
+    "type": "licensed"
+  },
+  "language": "nb"
+}

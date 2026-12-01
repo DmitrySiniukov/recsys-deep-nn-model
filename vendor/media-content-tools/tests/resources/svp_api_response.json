@@ -1,0 +1,222 @@
+{
+  "_links": {
+    "self": {
+      "href": "http://svp.vg.no/svp/api/v1/vgtv/assets?before=525783246&after=1525694400"
+    }
+  },
+  "_embedded": {
+    "assets": [
+      {
+        "id": 133378,
+        "title": "Derfor er Kardashian-familien kjent: Sex-tapen som endret alt",
+        "titleFront": "",
+        "description": "Millioninntekter, en sex-tape, familiedrama og kjærlighetsforhold. Vi gir deg alt du må vite om Kardashian-familien!",
+        "descriptionFront": "",
+        "displays": 129528,
+        "showDisplays": true,
+        "created": 1477645224,
+        "updated": 1519897161,
+        "published": 1477645528,
+        "flightTimes": {
+          "start": 1477645200,
+          "end": null
+        },
+        "duration": 260440,
+        "assetType": "video",
+        "streamType": "vod",
+        "status": "active",
+        "playback": null,
+        "series": null,
+        "articleUrl": null,
+        "category": {
+          "id": 100065,
+          "title": "Panelet",
+          "parentId": 5,
+          "showCategory": true,
+          "isSeries": true,
+          "order": 37,
+          "stats": "5",
+          "ageLimit": null,
+          "lastAsset": {
+            "id": 153412
+          },
+          "additional": {
+            "description": "Harm & Hegseth inviterer gjester i studio for å diskutere siste ukes hendelser.",
+            "shortDescription": "",
+            "shortPath": null,
+            "images": {
+              "icon": "https://imbo.vgtv.no/users/vgtv/images/d6b4c240b9b9a78e16303cc70c5f660c"
+            },
+            "image": "https://imbo.vgtv.no/users/vgtv/images/aaefe9d17dfa81f9654d735576030524",
+            "isImageUploaded": true,
+            "logo": "https://imbo.vgtv.no/users/vgtv/images/97e01f4e5da9dc6a25d8c2a8e7255a9e",
+            "background": "https://imbo.vgtv.no/users/vgtv/images/60b78380455bc60bcdbadc335886bf2b",
+            "backgroundColor": "",
+            "showPlayerLogo": true,
+            "playerLogoImage": null,
+            "trackingCode": "https://visitanalytics.userreport.com/hit.gif?t=VGN129891f1",
+            "showEndPoster": true,
+            "showComments": true,
+            "allowAllDevices": true,
+            "adCampaignId": "",
+            "autoPlayNextAsset": true,
+            "autoPlayNextEmbed": true,
+            "notificationMailEnabled": true,
+            "metadata": {}
+          }
+        },
+        "images": {
+          "main": "https://imbo.vgtv.no/users/vgtv/images/83180be267fc273f03e2be4f646639e9.jpg",
+          "front": null,
+          "snapshots": "https://imbo.vgtv.no/users/vgtv/images/c62a2122a8fd28429cf015389110a9e7.jpg",
+          "featured": null
+        },
+        "streamUrls": {
+          "hls": "https://svpvod-vh.akamaized.net/i/2016/11/0607fcfde627d3f75383098be647edea/,1280_720_3500,960_540_2000,640_360_1000,480_270_500,.mp4.csmil/master.m3u8",
+          "hds": "https://svpvod-vh.akamaized.net/z/2016/11/0607fcfde627d3f75383098be647edea/,1280_720_3500,960_540_2000,640_360_1000,480_270_500,.mp4.csmil/manifest.f4m",
+          "mp4": "https://svpvodps-vh.akamaized.net/2016/11/0607fcfde627d3f75383098be647edea/1280_720_3500.mp4",
+          "pseudostreaming": [
+            "https://svpvodps-vh.akamaized.net/2016/11/0607fcfde627d3f75383098be647edea/960_540_2000.mp4",
+            "https://svpvodps-vh.akamaized.net/2016/11/0607fcfde627d3f75383098be647edea/640_360_1000.mp4",
+            "https://svpvodps-vh.akamaized.net/2016/11/0607fcfde627d3f75383098be647edea/480_270_500.mp4"
+          ]
+        },
+        "streamConfiguration": {
+          "properties": []
+        },
+        "additional": {
+          "settings": {
+            "showAds": true,
+            "showEmbed": true,
+            "showComments": true,
+            "ageLimit": null,
+            "tonoRegistered": false,
+            "source": 6,
+            "notes": null,
+            "showInNewest": true,
+            "loopGeneratorEnabled": true,
+            "escenicId": null,
+            "playhead": 0,
+            "startIndexPoint": null
+          },
+          "chapters": [],
+          "featuredChapters": [],
+          "barrels": [],
+          "url": "www.vgtv.no/video/133378/derfor-er-kardashian-familien-kjent-sex-tapen-som-endret-alt",
+          "externalId": "Pw9yXRbR",
+          "cuePoints": [],
+          "sourceFiles": [
+            {
+              "width": 1280,
+              "height": 720,
+              "bitrate": 3500,
+              "sourceFile": "/2016/11/0607fcfde627d3f75383098be647edea/1280_720_3500.mp4"
+            },
+            {
+              "width": 960,
+              "height": 540,
+              "bitrate": 2000,
+              "sourceFile": "/2016/11/0607fcfde627d3f75383098be647edea/960_540_2000.mp4"
+            },
+            {
+              "width": 640,
+              "height": 360,
+              "bitrate": 1000,
+              "sourceFile": "/2016/11/0607fcfde627d3f75383098be647edea/640_360_1000.mp4"
+            },
+            {
+              "width": 480,
+              "height": 270,
+              "bitrate": 500,
+              "sourceFile": "/2016/11/0607fcfde627d3f75383098be647edea/480_270_500.mp4"
+            }
+          ],
+          "externalCategoryId": "",
+          "nextAsset": {
+            "id": 140604
+          },
+          "subtitles": [
+            {
+              "language": "nb_NO",
+              "url": "https://vgtvsub-vh.akamaihd.net/2016/10/133378/1479149320_nb_NO.vtt",
+              "default": true
+            }
+          ],
+          "tags": [
+            "11da800a-7547-48fa-8c55-9d14cda0eae5",
+            "297d91c1-2278-46d4-9969-bef3ef86de15",
+            "615fb0a9-7a7d-4f2b-bd6e-16def9c6ea09",
+            "b6c0f314-b477-4479-9b35-86a87f0a6548",
+            "cf997e11-3701-4693-b059-34c7cc23dbda"
+          ],
+          "stories": [],
+          "access": {},
+          "metadata": {
+            "recognition": "{\"celebrities\":\"s3://eu-west-1/svp-rekognition/rekognition/vgtv/133378/celebrities.json\",\"labels\":\"s3://eu-west-1/svp-rekognition/rekognition/vgtv/133378/labels.json\"}",
+            "tagsSuggestions": "[{\"id\":\"defdde70-e22a-4945-ac78-d0d5300ee14e\",\"title\":\"Bil\",\"type\":\"descriptor\",\"score\":0.4212346368960309}]",
+            "transcript": "https://vgtvsub-vh.akamaihd.net/2018/02/5a746d5aee791d348aaa9af0/transcript.txt",
+            "newsValue": "3",
+            "newsLifetime": "2",
+            "playlist": ""
+          }
+        },
+        "provider": "vgtv",
+        "_embedded": {
+          "tags": [
+            {
+              "id": "11da800a-7547-48fa-8c55-9d14cda0eae5",
+              "tag": "Kourtney Kardashian",
+              "_links": {
+                "self": {
+                  "href": "https://svp.vg.no/svp/api/v1/vgtv/tags/11da800a-7547-48fa-8c55-9d14cda0eae5"
+                }
+              }
+            },
+            {
+              "id": "297d91c1-2278-46d4-9969-bef3ef86de15",
+              "tag": "Khloe Kardashian",
+              "_links": {
+                "self": {
+                  "href": "https://svp.vg.no/svp/api/v1/vgtv/tags/297d91c1-2278-46d4-9969-bef3ef86de15"
+                }
+              }
+            },
+            {
+              "id": "615fb0a9-7a7d-4f2b-bd6e-16def9c6ea09",
+              "tag": "Caitlyn Jenner",
+              "_links": {
+                "self": {
+                  "href": "https://svp.vg.no/svp/api/v1/vgtv/tags/615fb0a9-7a7d-4f2b-bd6e-16def9c6ea09"
+                }
+              }
+            },
+            {
+              "id": "b6c0f314-b477-4479-9b35-86a87f0a6548",
+              "tag": "Kendall Jenner",
+              "_links": {
+                "self": {
+                  "href": "https://svp.vg.no/svp/api/v1/vgtv/tags/b6c0f314-b477-4479-9b35-86a87f0a6548"
+                }
+              }
+            },
+            {
+              "id": "cf997e11-3701-4693-b059-34c7cc23dbda",
+              "tag": "Kardashian-søstrene",
+              "_links": {
+                "self": {
+                  "href": "https://svp.vg.no/svp/api/v1/vgtv/tags/cf997e11-3701-4693-b059-34c7cc23dbda"
+                }
+              }
+            }
+          ]
+        },
+        "_links": {
+          "self": {
+            "href": "https://svp.vg.no/svp/api/v1/vgtv/assets/133378"
+          }
+        }
+      }
+    ]
+  },
+  "total_items": 1
+}

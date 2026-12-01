@@ -1,0 +1,46 @@
+{
+  "query": {
+    "bool": {
+      "filter": [
+        {
+          "terms": {
+            "provider": [
+              "foo"
+            ]
+          }
+        },
+        {
+          "terms": {
+            "id": [
+              1234
+            ]
+          }
+        },
+        {
+          "range": {
+            "tested": {
+              "gte": 1514764800,
+              "lte": 1514851200
+            }
+          }
+        },
+        {
+          "terms": {
+            "status": [
+              "baz"
+            ]
+          }
+        }
+      ],
+      "must_not": [
+        {
+          "terms": {
+            "status": [
+              "bar"
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

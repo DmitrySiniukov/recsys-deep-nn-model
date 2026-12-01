@@ -1,0 +1,440 @@
+[
+  {
+    "_index": "videos",
+    "_type": "video",
+    "_id": "ab:267071",
+    "_score": null,
+    "_source": {
+      "id": 267071,
+      "title": "H\u00e4r \u00e5ker han ner i vattenfallet",
+      "titleFront": "",
+      "description": "Jannes virala lista",
+      "descriptionFront": null,
+      "displays": null,
+      "showDisplays": true,
+      "created": 1538377264,
+      "updated": 1538406318,
+      "published": 1538377332,
+      "flightTimes": {
+        "start": 1538377260,
+        "end": null
+      },
+      "duration": 52940,
+      "assetType": "video",
+      "streamType": "vod",
+      "status": "inactive",
+      "playback": null,
+      "series": null,
+      "articleUrl": null,
+      "category": {
+        "id": 227,
+        "title": "Aftonbladet Morgon Sport",
+        "parentId": 5,
+        "showCategory": true,
+        "isSeries": false,
+        "order": null,
+        "stats": null,
+        "ageLimit": null,
+        "lastAsset": {
+          "id": 267079
+        },
+        "additional": {
+          "description": null,
+          "shortDescription": null,
+          "shortPath": "sportmorgon",
+          "images": [],
+          "image": "https://imbo.vgtv.no/users/ab_/images/9e060894f4d0012f2833241df852b776.jpg",
+          "isImageUploaded": false,
+          "logo": null,
+          "background": null,
+          "backgroundColor": null,
+          "showPlayerLogo": true,
+          "playerLogoImage": null,
+          "trackingCode": null,
+          "showEndPoster": true,
+          "showComments": true,
+          "allowAllDevices": true,
+          "adCampaignId": null,
+          "autoPlayNextAsset": false,
+          "autoPlayNextEmbed": false,
+          "notificationMailEnabled": true,
+          "metadata": []
+        }
+      },
+      "images": {
+        "main": "https://imbo.vgtv.no/users/ab_/images/139ac4d284503f87824679fc4dbf26e9.jpg",
+        "front": null,
+        "snapshots": "https://imbo.vgtv.no/users/ab_/images/e4eaea964e3da6447fdbb1804f061c70.jpg",
+        "featured": null
+      },
+      "streamUrls": {
+        "hls": "https://absvpsecurefvod-vh.akamaihd.net/i/2018/10/7450710c050dc5b7f53a586f0104d9ce/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/master.m3u8",
+        "hds": "http://absvpsecurefvod-vh.akamaihd.net/z/2018/10/7450710c050dc5b7f53a586f0104d9ce/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/manifest.f4m",
+        "mp4": null,
+        "pseudostreaming": null
+      },
+      "streamConfiguration": {
+        "properties": [
+          "tokenSecured",
+          "geoblocked",
+          "encrypted"
+        ]
+      },
+      "additional": {
+        "settings": {
+          "showAds": true,
+          "showEmbed": false,
+          "showComments": false,
+          "ageLimit": null,
+          "tonoRegistered": false,
+          "createdBy": "michael.gustafsson@schibsted.com",
+          "lastEditedBy": "sofia.rostrom.andersson@schibsted.com",
+          "source": 0,
+          "notes": null,
+          "showInNewest": true,
+          "loopGeneratorEnabled": false,
+          "escenicId": null,
+          "playhead": 0,
+          "startIndexPoint": null
+        },
+        "chapters": [],
+        "featuredChapters": [],
+        "barrels": [],
+        "url": "//tv.aftonbladet.se/abtv/articles/267071",
+        "externalId": "oTDHSdbO",
+        "cuePoints": [],
+        "sourceFiles": [],
+        "nextAsset": {
+          "id": 267073
+        },
+        "subtitles": [],
+        "tags": [
+          "b5086554420e60771da14b1367d63a6f6cb03591",
+          "0d44bfa6a8973cbdfd21a6a2d17b832d076bc15e",
+          "281cf3f1-ef46-458f-8c32-271c4b293307"
+        ],
+        "stories": [],
+        "access": "[]",
+        "metadata": "{\"campaignId\": \"\", \"productId\": \"\", \"refPartner\": \"\", \"statisticsTitle\": \"H\\u00e4r \\u00e5ker han ner i vattenfallet\", \"exportedToAbse\": \"267071\", \"newsValue\": \"3\", \"newsLifetime\": \"2\"}"
+      },
+      "tags": [
+        {
+          "id": "b5086554420e60771da14b1367d63a6f6cb03591",
+          "tag": "Sociala medier"
+        },
+        {
+          "id": "0d44bfa6a8973cbdfd21a6a2d17b832d076bc15e",
+          "tag": "Kanot"
+        },
+        {
+          "id": "281cf3f1-ef46-458f-8c32-271c4b293307",
+          "tag": "Extremsport"
+        }
+      ],
+      "provider": "ab",
+      "showInNewest": true
+    },
+    "sort": [
+      155711
+    ]
+  },
+  {
+    "_index": "videos",
+    "_type": "video",
+    "_id": "ab:267072",
+    "_score": null,
+    "_source": {
+      "id": 267072,
+      "title": "Malen som blivit ett meme",
+      "titleFront": "",
+      "description": "Jannes virala lista",
+      "descriptionFront": null,
+      "displays": 441,
+      "showDisplays": true,
+      "created": 1538377380,
+      "updated": 1538380957,
+      "published": 1538377414,
+      "flightTimes": {
+        "start": 1538377380,
+        "end": null
+      },
+      "duration": 59480,
+      "assetType": "video",
+      "streamType": "vod",
+      "status": "active",
+      "playback": null,
+      "series": null,
+      "articleUrl": null,
+      "category": {
+        "id": 224,
+        "title": "Aftonbladet Morgon",
+        "parentId": 4,
+        "showCategory": true,
+        "isSeries": true,
+        "order": 50,
+        "stats": null,
+        "ageLimit": null,
+        "lastAsset": {
+          "id": 267870
+        },
+        "additional": {
+          "description": "Aftonbladet Morgon \u00e4r Sveriges snabbaste nyhetsprogram som kastar dig direkt in i nyhetsfl\u00f6det. Med Aftonbladet Morgon h\u00e4nger du med i det senaste n\u00e4r det g\u00e4ller nyheter, sport, n\u00f6je och viralt. Sj\u00e4lvklart s\u00e4nder vi live vid stora nyhetsh\u00e4ndelser. V\u00e5ra programledare \u00e4r Maria Bjaring, Claes \u00c5keson och Robert Aschberg.",
+          "shortDescription": "F\u00e5 koll p\u00e5 nyheter och snackisar - varje morgon",
+          "shortPath": "morgon",
+          "images": {},
+          "image": "http://imbo.vgtv.no/users/ab_/images/44f542014e32efcc3d0a235578c045f8",
+          "isImageUploaded": true,
+          "logo": "http://imbo.vgtv.no/users/ab_/images/400ead72f4431c0d3463045dc7244726.jpg",
+          "background": null,
+          "backgroundColor": null,
+          "showPlayerLogo": true,
+          "playerLogoImage": null,
+          "trackingCode": null,
+          "showEndPoster": true,
+          "showComments": true,
+          "allowAllDevices": true,
+          "adCampaignId": null,
+          "autoPlayNextAsset": false,
+          "autoPlayNextEmbed": false,
+          "notificationMailEnabled": true,
+          "metadata": {
+            "instagramUrl": {
+              "value": "http://www.instagram.com/abmorgon",
+              "inherited": false
+            },
+            "mailUrl": {
+              "value": "abmorgon@aftonbladet.se ",
+              "inherited": false
+            },
+            "twitterUrl": {
+              "value": "http://www.twitter.com/ABmorgon",
+              "inherited": false
+            }
+          }
+        }
+      },
+      "images": {
+        "main": "http://imbo.vgtv.no/users/ab_/images/1d109e9196389264795ca14b6f334855.jpg",
+        "front": null,
+        "snapshots": "http://imbo.vgtv.no/users/ab_/images/e8843496b09925d88771ea28baeeaf5b.jpg",
+        "featured": null
+      },
+      "streamUrls": {
+        "hls": "https://absvpgeovod-vh.akamaihd.net/i/2018/10/88db2cc2997fcd0118039ff8023dab8f/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/master.m3u8",
+        "hds": "https://absvpgeovod-vh.akamaihd.net/z/2018/10/88db2cc2997fcd0118039ff8023dab8f/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/manifest.f4m",
+        "mp4": "https://absvpgeovodps-vh.akamaihd.net/2018/10/88db2cc2997fcd0118039ff8023dab8f/1280_720_2800.mp4",
+        "pseudostreaming": [
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/88db2cc2997fcd0118039ff8023dab8f/960_540_1500.mp4",
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/88db2cc2997fcd0118039ff8023dab8f/640_360_800.mp4",
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/88db2cc2997fcd0118039ff8023dab8f/480_270_300.mp4"
+        ]
+      },
+      "streamConfiguration": {
+        "properties": [
+          "geoblocked"
+        ]
+      },
+      "additional": {
+        "settings": {
+          "showAds": true,
+          "showEmbed": false,
+          "showComments": false,
+          "ageLimit": null,
+          "tonoRegistered": false,
+          "createdBy": "michael.gustafsson@schibsted.com",
+          "lastEditedBy": "thomas.lilja@schibsted.com",
+          "source": 0,
+          "notes": null,
+          "showInNewest": true,
+          "loopGeneratorEnabled": false,
+          "escenicId": null,
+          "playhead": 0,
+          "startIndexPoint": null
+        },
+        "nextAsset": {
+          "id": 267067
+        },
+        "tags": [
+          "26af75fe243bff27ea5c8cfec5de4a30784d2185",
+          "b5086554420e60771da14b1367d63a6f6cb03591"
+        ],
+        "metadata": "{\"campaignId\": \"\", \"productId\": \"\", \"refPartner\": \"\", \"statisticsTitle\": \"Malen som blivit ett meme\", \"exportedToAbse\": \"267072\", \"newsValue\": \"3\", \"newsLifetime\": \"2\"}"
+      },
+      "provider": "ab",
+      "_embedded": {
+        "tags": [
+          {
+            "id": "26af75fe243bff27ea5c8cfec5de4a30784d2185",
+            "tag": "Djur & natur",
+            "_links": {
+              "self": {
+                "href": "http://svp.vg.no/svp/api/v1/ab/tags/26af75fe243bff27ea5c8cfec5de4a30784d2185"
+              }
+            }
+          },
+          {
+            "id": "b5086554420e60771da14b1367d63a6f6cb03591",
+            "tag": "Sociala medier",
+            "_links": {
+              "self": {
+                "href": "http://svp.vg.no/svp/api/v1/ab/tags/b5086554420e60771da14b1367d63a6f6cb03591"
+              }
+            }
+          }
+        ]
+      },
+      "_links": {
+        "self": {
+          "href": "http://svp.vg.no/svp/api/v1/ab/assets/267072"
+        }
+      },
+      "showInNewest": true
+    },
+    "sort": [
+      282286
+    ]
+  },
+  {
+    "_index": "videos",
+    "_type": "video",
+    "_id": "ab:267073",
+    "_score": null,
+    "_source": {
+      "id": 267073,
+      "title": "Stage divingen g\u00e5r inte helt som planerat",
+      "titleFront": "",
+      "description": "Jannes virala lista",
+      "descriptionFront": null,
+      "displays": 1826,
+      "showDisplays": true,
+      "created": 1538377565,
+      "updated": 1538394252,
+      "published": 1538377606,
+      "flightTimes": {
+        "start": 1538377560,
+        "end": null
+      },
+      "duration": 64360,
+      "assetType": "video",
+      "streamType": "vod",
+      "status": "active",
+      "playback": null,
+      "series": null,
+      "articleUrl": null,
+      "category": {
+        "id": 228,
+        "title": "Aftonbladet Morgon N\u00f6je",
+        "parentId": 26,
+        "showCategory": true,
+        "isSeries": false,
+        "order": null,
+        "stats": null,
+        "ageLimit": null,
+        "lastAsset": {
+          "id": 267842
+        },
+        "additional": {
+          "description": null,
+          "shortDescription": null,
+          "shortPath": "nojemorgon",
+          "images": {},
+          "image": "http://imbo.vgtv.no/users/ab_/images/34011a2ce18b8db4ca6afae28ed7331a.jpg",
+          "isImageUploaded": false,
+          "logo": null,
+          "background": null,
+          "backgroundColor": null,
+          "showPlayerLogo": true,
+          "playerLogoImage": null,
+          "trackingCode": null,
+          "showEndPoster": true,
+          "showComments": true,
+          "allowAllDevices": true,
+          "adCampaignId": null,
+          "autoPlayNextAsset": false,
+          "autoPlayNextEmbed": false,
+          "notificationMailEnabled": true,
+          "metadata": {}
+        }
+      },
+      "images": {
+        "main": "http://imbo.vgtv.no/users/ab_/images/f0f356368224df9d278e0029897712dd.jpg",
+        "front": null,
+        "snapshots": "http://imbo.vgtv.no/users/ab_/images/638562c124124057b49d1d90b00477a8.jpg",
+        "featured": null
+      },
+      "streamUrls": {
+        "hls": "https://absvpgeovod-vh.akamaihd.net/i/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/master.m3u8",
+        "hds": "https://absvpgeovod-vh.akamaihd.net/z/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/,1280_720_2800,960_540_1500,640_360_800,480_270_300,.mp4.csmil/manifest.f4m",
+        "mp4": "https://absvpgeovodps-vh.akamaihd.net/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/1280_720_2800.mp4",
+        "pseudostreaming": [
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/960_540_1500.mp4",
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/640_360_800.mp4",
+          "https://absvpgeovodps-vh.akamaihd.net/2018/10/5b0b2a721b986b033c4e6664adb4f4fb/480_270_300.mp4"
+        ]
+      },
+      "streamConfiguration": {
+        "properties": [
+          "geoblocked"
+        ]
+      },
+      "additional": {
+        "settings": {
+          "showAds": true,
+          "showEmbed": false,
+          "showComments": false,
+          "ageLimit": null,
+          "tonoRegistered": false,
+          "createdBy": "michael.gustafsson@schibsted.com",
+          "lastEditedBy": "sandra.wejbro@schibsted.com",
+          "source": 0,
+          "notes": null,
+          "showInNewest": true,
+          "loopGeneratorEnabled": false,
+          "escenicId": null,
+          "playhead": 0,
+          "startIndexPoint": null
+        },
+        "nextAsset": {
+          "id": 267071
+        },
+        "tags": [
+          "5a7ababac43b35df0ef990cf41da501e6d941f66",
+          "b5086554420e60771da14b1367d63a6f6cb03591"
+        ],
+        "metadata": "{\"campaignId\": \"\", \"productId\": \"\", \"refPartner\": \"\", \"statisticsTitle\": \"Stage diving g\\u00e5r inte helt som planerat\", \"exportedToAbse\": \"267073\", \"newsValue\": \"3\", \"newsLifetime\": \"2\"}"
+      },
+      "provider": "ab",
+      "_embedded": {
+        "tags": [
+          {
+            "id": "5a7ababac43b35df0ef990cf41da501e6d941f66",
+            "tag": "Musik",
+            "_links": {
+              "self": {
+                "href": "http://svp.vg.no/svp/api/v1/ab/tags/5a7ababac43b35df0ef990cf41da501e6d941f66"
+              }
+            }
+          },
+          {
+            "id": "b5086554420e60771da14b1367d63a6f6cb03591",
+            "tag": "Sociala medier",
+            "_links": {
+              "self": {
+                "href": "http://svp.vg.no/svp/api/v1/ab/tags/b5086554420e60771da14b1367d63a6f6cb03591"
+              }
+            }
+          }
+        ]
+      },
+      "_links": {
+        "self": {
+          "href": "http://svp.vg.no/svp/api/v1/ab/assets/267073"
+        }
+      },
+      "showInNewest": true
+    },
+    "sort": [
+      282287
+    ]
+  }
+]

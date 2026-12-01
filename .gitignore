@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+*.log
+
+# Interaction logs, article hash tables, and TFRecords are too large for git
+# and contain production behavioural data. Keep them on disk only.
+data/**/*.dat
+data/**/*.tfrecords
+data/lda/*.pickle
+
+# Full training checkpoints (hundreds of MB each)
+models/model_61_percent.h5
+models/model_the_best.h5

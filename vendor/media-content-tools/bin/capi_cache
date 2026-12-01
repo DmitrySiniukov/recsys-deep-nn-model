@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+import argparse
+import datetime
+import os
+
+from media_content_tools import CAPIClient
+
+
+def date(s):
+    return datetime.datetime.strptime(s, "%Y-%m-%d")
+
+
+default_capi = os.environ["CAPI_KEY"] if "CAPI_KEY" in os.environ else None
+
+argparser = argparse.ArgumentParser()
+argparser.add_argument("--capi-key", default=default_capi, help="CAPI api key.")
+argparser.add_argument("--start-date", required=True, type=date, help="Start date in form YYYY-MM-DD")
+argparser.add_argument("--end-date", required=True, type=date, help="End date in form YYYY-MM-DD")
+argparser.add_argument("--cache-dir", default=CAPIClient._DEFAULT_CACHE_DIR, help="Optional path to cache dir")
+args = argparser.parse_args()
+
+content_cache = CAPIClient.CAPIClient(args.capi_key, cache_dir=args.cache_dir, prefetch_dates=(args.start_date,
+                                                                                               args.end_date))
