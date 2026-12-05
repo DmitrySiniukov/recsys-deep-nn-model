@@ -1,4 +1,4 @@
-# A Deep Learning Based Recommendation System for an Online Newspaper
+# A Deep Learning Based Recommendation System for www.aftenposten.no Online Newspaper
 
 Master's thesis project, Machine Learning, KTH Royal Institute of Technology.
 
